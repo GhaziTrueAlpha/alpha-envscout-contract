@@ -6,3 +6,6 @@
 ## v0.4.0 — 2020-12-26
 - document add JavaScript process.env and import.meta.env parser implementation notes in DEVLOG
 
+## v0.6.0 — 2021-06-02
+- prepare add shell parameter expansion scanner with default capture implementation notes in DEVLOG
+
