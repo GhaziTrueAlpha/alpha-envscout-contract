@@ -9,3 +9,6 @@
 ## v0.6.0 — 2021-06-02
 - prepare add shell parameter expansion scanner with default capture implementation notes in DEVLOG
 
+## v0.8.0 — 2021-12-14
+- document add Dockerfile ENV and ARG instruction scanner implementation notes in DEVLOG
+
