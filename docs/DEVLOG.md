@@ -12,3 +12,6 @@
 ## v0.8.0 — 2021-12-14
 - document add Dockerfile ENV and ARG instruction scanner implementation notes in DEVLOG
 
+## v0.10.0 — 2022-04-22
+- record add compose environment block parser for list and map forms implementation notes in DEVLOG
+
