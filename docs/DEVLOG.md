@@ -18,3 +18,6 @@
 ## v0.12.0 — 2024-03-10
 - document add secret-default and conflicting-default lint checks implementation notes in DEVLOG
 
+## v0.14.0 — 2025-05-19
+- tighten wire recursive repository scanner with skip-directory filter implementation notes in DEVLOG
+
