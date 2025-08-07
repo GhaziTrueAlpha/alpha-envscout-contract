@@ -21,3 +21,6 @@
 ## v0.14.0 — 2025-05-19
 - tighten wire recursive repository scanner with skip-directory filter implementation notes in DEVLOG
 
+## v0.16.0 — 2025-08-07
+- summarize render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
+
