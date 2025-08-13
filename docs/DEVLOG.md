@@ -24,3 +24,6 @@
 ## v0.16.0 — 2025-08-07
 - summarize render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
 
+## v0.17.0 — 2025-08-13
+- clarify render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
+
