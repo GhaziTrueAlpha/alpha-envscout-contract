@@ -27,3 +27,6 @@
 ## v0.17.0 — 2025-08-13
 - clarify render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
 
+## v0.19.0 — 2026-09-25
+- review implement EnvScout CLI with example export and fail-on-warning gate implementation notes in DEVLOG
+
