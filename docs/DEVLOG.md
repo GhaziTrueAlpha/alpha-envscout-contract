@@ -30,3 +30,6 @@
 ## v0.19.0 — 2026-09-25
 - review implement EnvScout CLI with example export and fail-on-warning gate implementation notes in DEVLOG
 
+## v0.21.0 — 2026-10-29
+- tighten add parser, scanner and fixture regression tests implementation notes in DEVLOG
+
