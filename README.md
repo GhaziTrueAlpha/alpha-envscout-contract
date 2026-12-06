@@ -1,18 +1,49 @@
 # EnvScout Environment Contract Extractor
 
-> Developers forget which environment variables an app needs until deployment breaks. EnvScout scans Python, JavaScript, shell, Dockerfile and compose files to generate a documented .env.example contract and JSON inventory.
+Developers forget which environment variables an app needs until deployment breaks. EnvScout scans Python, JavaScript, shell, Dockerfile and compose files to generate a documented .env.example contract and JSON inventory.
 
-**Stack:** Python
+**Stack:** Python  
+**Edition:** Public  
+**Maintainer:** Alpha Insiders
 
-**Status:** v0.21.0 development checkpoint (2026-10-29)
+## Features
+- Detects env reads across Python, JS/TS, shell, Dockerfile and compose files
+- Renders ready-to-edit .env.example with sources and defaults
+- Lints secret-like defaults and conflicting default values for CI
 
-## Recent checkpoints
-- v0.16.0 (2025-08-07): summarize render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
-- v0.17.0 (2025-08-13): clarify render sourced .env.example blocks and structured JSON reports implementation notes in DEVLOG
-- v0.18.0 (2026-09-15): render sourced .env.example blocks and structured JSON reports
-- v0.19.0 (2026-09-25): review implement EnvScout CLI with example export and fail-on-warning gate implementation notes in DEVLOG
-- v0.20.0 (2026-10-22): implement EnvScout CLI with example export and fail-on-warning gate
-- v0.21.0 (2026-10-29): tighten add parser, scanner and fixture regression tests implementation notes in DEVLOG
+## Quick start
+```bash
+python -m envscout.cli samples/mini --example .env.example
+```
 
-## Next milestone
-- v0.22.0: add parser, scanner and fixture regression tests
+## Project layout
+- `CHANGELOG.md`
+- `LICENSE`
+- `README.md`
+- `VERSION`
+- `docs/ARCHITECTURE.md`
+- `docs/DEVLOG.md`
+- `envscout/__init__.py`
+- `envscout/cli.py`
+- `envscout/langs/__init__.py`
+- `envscout/langs/compose_lang.py`
+- `envscout/langs/docker_lang.py`
+- `envscout/langs/js_lang.py`
+- `envscout/langs/python_lang.py`
+- `envscout/langs/shell_lang.py`
+- `envscout/lints.py`
+- `envscout/models.py`
+- `envscout/render.py`
+- `envscout/scanner.py`
+- `samples/mini/Dockerfile`
+- `samples/mini/app.js`
+- `samples/mini/app.py`
+- `samples/mini/docker-compose.yml`
+- `samples/mini/run.sh`
+- `tests/test_envscout.py`
+
+## Versioning
+This repository follows a versioned commit timeline: each commit records a concrete milestone from 0.1.0 up to v1.0.0. See `CHANGELOG.md` for the release timeline.
+
+## License
+MIT © 2026 Alpha Insiders
